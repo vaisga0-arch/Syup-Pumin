@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pumin Syrup - Order Online</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+.header{
+background:#111;
+color:white;
+text-align:center;
+padding:40px 20px;
+}
+
+.header h1{
+font-size:45px;
+color:#ff3b3b;
+}
+
+.header p{
+font-size:20px;
+margin-top:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:20px;
+}
+
+.product-card{
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.product-image{
+width:100%;
+max-width:400px;
+display:block;
+margin:auto;
+border-radius:10px;
+}
+
+.price{
+font-size:35px;
+color:#e60000;
+font-weight:bold;
+text-align:center;
+margin:20px 0;
+}
+
+.section{
+margin-top:25px;
+}
+
+.section h2{
+color:#111;
+margin-bottom:10px;
+}
+
+ul{
+padding-left:20px;
+}
+
+li{
+margin:8px 0;
+}
+
+.order-box{
+background:#fff3cd;
+padding:20px;
+border-radius:10px;
+margin-top:25px;
+text-align:center;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#25D366;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-size:18px;
+margin-top:15px;
+}
+
+.call-btn{
+background:#007bff;
+margin-right:10px;
+}
+
+.footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">
+<h1>Pumin Syrup</h1>
+<p>Multivitamin & Multimineral Syrup</p>
+</div>
+
+<div class="container">
+
+<div class="product-card">
+
+<img src="pumin.jpg" alt="Pumin Syrup" class="product-image">
+
+<div class="price">
+৳360 Only
+</div>
+
+<div class="section">
+<h2>পণ্যের বিবরণ</h2>
+<p>
+Pumin Syrup একটি হারবাল স্বাস্থ্য সহায়ক সিরাপ।
+দৈনন্দিন দুর্বলতা, ক্লান্তি ও কর্মক্ষমতা বজায় রাখতে সহায়ক।
+</p>
+</div>
+
+<div class="section">
+<h2>প্রধান উপাদান</h2>
+<ul>
+<li>Paederia foetida</li>
+<li>Allium sativum (রসুন)</li>
+<li>Zingiber officinale (আদা)</li>
+<li>Piper longum</li>
+<li>Plumbago zeylanica</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>ব্যবহারের ক্ষেত্র</h2>
+<ul>
+<li>সাধারণ দুর্বলতা</li>
+<li>স্নায়বিক দুর্বলতা</li>
+<li>শারীরিক ক্লান্তি</li>
+<li>দৈনন্দিন কর্মক্ষমতা বজায় রাখতে সহায়ক</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>সেবনবিধি</h2>
+<p>
+১–২ চা চামচ দিনে ২ বার অথবা চিকিৎসকের পরামর্শ অনুযায়ী।
+</p>
+</div>
+
+<div class="order-box">
+<h2>অর্ডার করুন</h2>
+
+<p><strong>কল:</strong> 01566080901</p>
+
+<p><strong>WhatsApp:</strong> 01810089667</p>
+
+<a href="tel:01566080901" class="btn call-btn">
+📞 Call Now
+</a>
+
+<a href="https://wa.me/8801810089667" class="btn">
+📱 WhatsApp Order
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 Pumin Syrup | All Rights Reserved
+</div>
+
+</body>
+</html>
